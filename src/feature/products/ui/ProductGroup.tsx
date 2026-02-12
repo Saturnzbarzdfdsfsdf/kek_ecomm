@@ -1,13 +1,12 @@
 import { useState } from 'react'
-import { useProducts } from '../model/useProducts'
+import { useProducts } from '@/entities/product/api'
 
 import { Pagination } from '@/shared/ui/Pagination'
 import { ProductCard } from '@/entities/product'
 
 import styles from './ProductGroup.module.scss'
 
-
-const ITEMS_PER_PAGE = 4 
+const ITEMS_PER_PAGE = 4
 const INITIAL_PAGE = 1
 
 export const ProductGroup = () => {

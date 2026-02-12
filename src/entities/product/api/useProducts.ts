@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query'
-import type { ApiResponse } from './types'
+import type { ApiResponse } from '../model/type'
 
 export const useProducts = (page: number, limit: number) =>
 	useQuery<ApiResponse>({
