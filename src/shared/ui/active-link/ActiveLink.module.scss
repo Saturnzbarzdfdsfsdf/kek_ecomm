@@ -1,0 +1,17 @@
+.link {
+	font-size: 20px;
+	font-weight: 700;
+	text-transform: uppercase;
+}
+
+.active {
+	color: #2563eb;
+}
+
+.inactive {
+	color: #ffffff;
+}
+
+.inactive:hover {
+	color: #3b82f6;
+}
