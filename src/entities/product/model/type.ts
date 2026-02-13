@@ -25,3 +25,11 @@ export interface ApiResponse {
 	meta: ApiMeta
 	items: IProduct[]
 }
+
+export interface IProductsParams {
+	page: number
+	limit: number
+	sort?: string
+	category?: string
+	search?: string
+}

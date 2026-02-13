@@ -1,16 +1,19 @@
 import { useParams } from 'react-router-dom'
-import { useProduct } from '@/entities/product/api'
+import { useProduct } from '@/entities/product/hooks'
 
 import { Container } from '@/shared/ui'
 
 import styles from './ProductPage.module.scss'
 
 const ProductPage = () => {
-	const { id } = useParams() // Получаем id из URL
-	const { data: product, isLoading } = useProduct(Number(id))
+	const { id } = useParams() 
+	const productId = id ? Number(id) : undefined 
+	
+	const { data: product, isLoading } = useProduct(productId)
 
 	if (isLoading) return <div>Загрузка...</div>
 	if (!product) return <div>Товар не найден</div>
+
 	return (
 		<main className={styles.contacts}>
 			<Container>

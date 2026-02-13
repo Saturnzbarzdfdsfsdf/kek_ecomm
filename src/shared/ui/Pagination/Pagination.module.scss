@@ -1,3 +1,5 @@
+@use '@/shared/scss/_var' as *;
+
 .pagination {
   display: flex;
   align-items: center;
@@ -32,9 +34,8 @@
 .pagination__page.active,
 .pagination__btn:hover:not(:disabled),
 .pagination__page:hover {
-  background: #007bff;
+  background: $primary-bg-color;
   color: white;
-  border-color: #007bff;
   transform: translateY(-1px);
   box-shadow: 0 4px 8px rgba(0, 123, 255, 0.2);
 }

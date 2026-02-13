@@ -1,3 +1,4 @@
+@use '@/shared/scss/_var' as *;
 .card {
 	display: flex;
 	flex-direction: column;
@@ -5,7 +6,7 @@
 	align-items: center;
 	gap: 8px;
 	border-radius: 16px;
-	background-color: rgb(244, 186, 79);
+	background-color: $primary-bg-color;
 	width: 250px;
 	height: auto;
 	overflow: hidden;
